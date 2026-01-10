@@ -1,0 +1,11 @@
+/home/nerdatmath/.config/nixpkgs/overlays
+/home/nerdatmath/.config/nixpkgs/overlays.nix
+/home/nerdatmath/src/rust/aoc/.devenv/bootstrap/bootstrapLib.nix
+/home/nerdatmath/src/rust/aoc/.devenv/bootstrap/default.nix
+/home/nerdatmath/src/rust/aoc/.devenv/bootstrap/resolve-lock.nix
+/home/nerdatmath/src/rust/aoc/.env
+/home/nerdatmath/src/rust/aoc/devenv.local.nix
+/home/nerdatmath/src/rust/aoc/devenv.lock
+/home/nerdatmath/src/rust/aoc/devenv.nix
+/home/nerdatmath/src/rust/aoc/devenv.yaml
+/run/user/1000/devenv-68ad33a/processes/native-manager.pid
