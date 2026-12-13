@@ -1,0 +1,2 @@
+[alias]
+new-day = "run --quiet --package xtask -- new-day"
