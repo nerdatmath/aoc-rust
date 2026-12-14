@@ -1295,3 +1295,11 @@ dependencies = [
  "parse-display-with",
  "pathfinding",
 ]
+
+[[package]]
+name = "y2026d01"
+version = "0.1.0"
+dependencies = [
+ "bag",
+ "thiserror",
+]
