@@ -1303,3 +1303,7 @@ dependencies = [
  "bag",
  "thiserror",
 ]
+
+[[package]]
+name = "y2026d02"
+version = "0.1.0"
