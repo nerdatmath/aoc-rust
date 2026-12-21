@@ -74,12 +74,11 @@ impl FromStr for Puzzle {
     type Err = ParseError;
 
     fn from_str(s: &str) -> Result<Self, Self::Err> {
-        let waypoints = s
-            .as_bytes()
-            .into_iter()
-            .copied()
-            .map(Waypoint::try_from)
-            .collect::<Result<_, _>>()?;
-        Ok(Self { waypoints })
+        Ok(Self {
+            waypoints: s
+                .bytes()
+                .map(Waypoint::try_from)
+                .collect::<Result<_, _>>()?,
+        })
     }
 }
